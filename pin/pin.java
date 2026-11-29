@@ -17,19 +17,13 @@ class pin {
         }
       else if (heslo.equals(heslotip) == false) {
         attempt--;
-        System.out.println("Spatne heslo, zkuste to znovu");
-
-    
-
-        
-      
-        
+        System.out.println("Spatne heslo, zkuste to znovu");  
       }
-        
+      }
+      if (attempt == 0) {
+        System.out.println("Pristup odepren");
       }
       
-    if(attempt == 0)
-      System.out.println("Pristup odepren");
     
 
     
